@@ -39,12 +39,12 @@ sudo apt install zenity
 ## Installation
 
 Clone the repository and run the installer script:
-
+```
 git clone https://github.com/aesaertthomas/tw20.git
 cd twenty-20-20
 chmod +x install_tw20.sh
 ./install_tw20.sh
-
+```
 
 After installation, the reminder will run automatically and display a popup every 20 minutes.
 
