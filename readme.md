@@ -40,7 +40,7 @@ sudo apt install zenity
 
 Clone the repository and run the installer script:
 
-git clone https://github.com/YOUR_USERNAME/twenty-20-20.git
+git clone https://github.com/aesaertthomas/tw20.git
 cd twenty-20-20
 chmod +x install_tw20.sh
 ./install_tw20.sh
