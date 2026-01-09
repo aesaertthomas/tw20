@@ -81,3 +81,6 @@ If you want to modify it for your own use, feel free to do so.
 
 If it helps you, I am glad.
 If not, that is also fine.
+
+
+btw if you clone or fork it you are forced to mention me. Thx. (especially you arthur)
